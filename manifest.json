@@ -1,0 +1,10 @@
+{
+  "id": "startup-empty-tab",
+  "name": "Startup Empty Tab",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "启动时只留一个空白「新标签页」，不加载上次的笔记，也不新建笔记或日记。",
+  "author": "bimezach",
+  "authorUrl": "https://github.com/bimezach",
+  "isDesktopOnly": false
+}
