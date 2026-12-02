@@ -78,3 +78,15 @@ It closes all document tabs right before the app quits, so the persisted workspa
 Command: *Close all document tabs and return to a new tab* — bind it to a hotkey for a one-press privacy screen.
 
 MIT licensed. Works on desktop and mobile.
+
+## Installation
+
+1. In Obsidian, open **Settings → Community plugins**, search for **Startup Empty Tab**, and install it.
+2. Alternatively, install the **BRAT** plugin and run `BRAT: Add a beta plugin for testing` with `bimezach/startup-empty-tab`.
+3. Or copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/startup-empty-tab/` and enable the plugin in the settings.
+
+## Usage
+
+1. Launch Obsidian. The main area opens an empty new tab: no previous note is restored and no new file is created.
+2. Open notes from the file explorer whenever you need them.
+3. Optional: bind the command **Close all document tabs and return to a new tab** to a hotkey for a one-press privacy screen.
