@@ -1,9 +1,9 @@
 {
   "id": "startup-empty-tab",
   "name": "Startup Empty Tab",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "minAppVersion": "1.4.0",
-  "description": "Keeps Obsidian's main area empty on startup: no previous note is restored, no new note or daily note is created.",
+  "description": "Keeps the main area empty on startup: no previous note restored, no new note or daily note created.",
   "author": "bimezach",
   "authorUrl": "https://github.com/bimezach",
   "isDesktopOnly": false
